@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  /* Default: Royal Emerald & Gold theme */
+  --bg-primary-dark: #022c22;
+  --bg-primary-accent: #064e3b;
+  --bg-primary-light: #ecfdf5;
+  --border-primary-light: #a7f3d0;
+  --text-primary-accent: #065f46;
+  --btn-primary: #059669;
+  --btn-primary-hover: #047857;
+  --badge-gold: #f59e0b;
+}
+
+[data-theme="emerald"] {
+  --bg-primary-dark: #022c22;
+  --bg-primary-accent: #064e3b;
+  --bg-primary-light: #ecfdf5;
+  --border-primary-light: #a7f3d0;
+  --text-primary-accent: #065f46;
+  --btn-primary: #059669;
+  --btn-primary-hover: #047857;
+  --badge-gold: #f59e0b;
+}
+
+[data-theme="indigo"] {
+  --bg-primary-dark: #1e1b4b;
+  --bg-primary-accent: #312e81;
+  --bg-primary-light: #eef2ff;
+  --border-primary-light: #c7d2fe;
+  --text-primary-accent: #3730a3;
+  --btn-primary: #4f46e5;
+  --btn-primary-hover: #4338ca;
+  --badge-gold: #f59e0b;
+}
+
+[data-theme="crimson"] {
+  --bg-primary-dark: #4c0519;
+  --bg-primary-accent: #881337;
+  --bg-primary-light: #fff1f2;
+  --border-primary-light: #fecdd3;
+  --text-primary-accent: #9f1239;
+  --btn-primary: #e11d48;
+  --btn-primary-hover: #be123c;
+  --badge-gold: #f59e0b;
+}
+
+[data-theme="navy"] {
+  --bg-primary-dark: #0f172a;
+  --bg-primary-accent: #1e3a8a;
+  --bg-primary-light: #eff6ff;
+  --border-primary-light: #bfdbfe;
+  --text-primary-accent: #1e40af;
+  --btn-primary: #2563eb;
+  --btn-primary-hover: #1d4ed8;
+  --badge-gold: #f59e0b;
+}
+
+.theme-bg-dark {
+  background-color: var(--bg-primary-dark);
+}
+
+.theme-bg-accent {
+  background-color: var(--bg-primary-accent);
+}
+
+.theme-bg-light {
+  background-color: var(--bg-primary-light);
+}
+
+.theme-border-light {
+  border-color: var(--border-primary-light);
+}
+
+.theme-text-accent {
+  color: var(--text-primary-accent);
+}
+
+.theme-btn-primary {
+  background-color: var(--btn-primary);
+}
+
+.theme-btn-primary:hover {
+  background-color: var(--btn-primary-hover);
+}
+
